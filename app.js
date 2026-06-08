@@ -48,10 +48,10 @@ const enableBoxes=()=>{
 };
      const showWinner=(winner)=>{
         if(winner!="Draw"){
-        msg.innerText=`Congratulations, Winner is ${winner}`;
+        msg.innerText=`Congratulations, The  Winner is ${winner}`;
         }
         else{
-            msg.innerText="Match is Draw";
+            msg.innerText="Match is Tie";
         }
         msgContainer.classList.remove("hide");
                         disableBoxes();
